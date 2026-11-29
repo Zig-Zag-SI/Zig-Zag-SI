@@ -54,7 +54,7 @@ and intelligent automation tools.
 
 <div align="center">
 
-<a href="https://www.agensi.io">
+<a href="https://agensi.io/creators/zig-zag">
 <img src="https://img.shields.io/badge/AGENSI-SKILL_MARKETPLACE-E9C775?style=for-the-badge&labelColor=29173F" alt="Agensi Marketplace"/>
 </a>
 
